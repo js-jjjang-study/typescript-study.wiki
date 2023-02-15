@@ -1,8 +1,7 @@
 
-[🏡 프로젝트 소스 주소 ](https://github.com/bradtraversy/vanillawebprojects)
-
-
 ## 🎰 타입스크립트로 미니프로젝트 만들기
+
+[🏡 프로젝트 소스 주소 ](https://github.com/bradtraversy/vanillawebprojects)
 
 ### 💁‍♂️ 소개
 
