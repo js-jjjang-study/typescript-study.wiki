@@ -1,4 +1,3 @@
-# 타입스크립트 스터디 Wiki
 
 [🏡 프로젝트 소스 주소 ](https://github.com/bradtraversy/vanillawebprojects)
 
