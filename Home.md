@@ -1,4 +1,8 @@
 
+<img src="https://user-images.githubusercontent.com/81623931/219063944-5e242c12-2505-4ce9-b157-9d393671ac99.png" width="200" height="200" />
+
+
+
 ## 🎰 타입스크립트로 미니프로젝트 만들기
 
 [🏡 프로젝트 소스 주소 ](https://github.com/bradtraversy/vanillawebprojects)
