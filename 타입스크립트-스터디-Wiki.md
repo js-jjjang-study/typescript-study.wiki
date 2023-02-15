@@ -3,7 +3,7 @@
 
 [🏡 프로젝트 소스 주소 ](https://github.com/bradtraversy/vanillawebprojects)
 
-### 💁‍♂️ 소개
+## 💁‍♂️ 소개
 
 - 매 주 한 개의 프로젝트를 타입스크립트로 구현합니다.
 - 한 주 간 구현해보면서 배운 점 및 느낀 점을 Wiki에 개인 별로 정리합니다.
