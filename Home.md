@@ -20,8 +20,6 @@
 ## 👨‍👩‍👧‍👦 타입스크립트 스터디 구성원
 | 무성 | 민호 | 소현 | 수현 | 혜원 |
 | ------------ | ------------- | ------------ | ------------- | ------------ | 
-| <img src="https://user-images.githubusercontent.com/79708688/219068620-c281448e-9674-46f4-a448-e06e8e9529f7.jpg" width="200" height="200" /> | <img src="https://user-images.githubusercontent.com/81623931/219071122-5defe6c5-80ed-4ae5-a17e-2e13220ef428.png" width="200" height="200" /> | <img src="https://user-images.githubusercontent.com/88651937/220116247-74b52daa-e8b3-43de-8154-81fdb8b477b6.jpg" width="200" height="200" /> | <img src="https://user-images.githubusercontent.com/81623931/219055444-cd25ea35-29ec-4621-9e9c-dfa76cf6af4a.jpg" width="200" height="200" /> | <img src="https://user-images.githubusercontent.com/50830078/219299024-4ccf25fb-64cb-4af0-bfdd-0372bb5fc06f.jpg" width="200" height="200" /> | 
+| <img src="https://user-images.githubusercontent.com/79708688/219068620-c281448e-9674-46f4-a448-e06e8e9529f7.jpg" width="200" height="200" /> | <img src="https://user-images.githubusercontent.com/81623931/219071122-5defe6c5-80ed-4ae5-a17e-2e13220ef428.png" width="200" height="200" /> | <img src="https://user-images.githubusercontent.com/88651937/220116956-43de85ce-1f52-49ac-967c-3968d88a9398.jpg" width="200" height="200" /> | <img src="https://user-images.githubusercontent.com/81623931/219055444-cd25ea35-29ec-4621-9e9c-dfa76cf6af4a.jpg" width="200" height="200" /> | <img src="https://user-images.githubusercontent.com/50830078/219299024-4ccf25fb-64cb-4af0-bfdd-0372bb5fc06f.jpg" width="200" height="200" /> | 
 
 <br>
-
-
